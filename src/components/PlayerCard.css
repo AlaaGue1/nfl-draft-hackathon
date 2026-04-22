@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+}
+
+/* ── Card shell ─────────────────────────────────────────────── */
+.pc-card {
+  display: flex;
+  width: 100%;
+  max-width: 900px;
+  background: #0d1b3e;
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  font-family: 'Barlow Condensed', sans-serif;
+}
+
+/* ── Position accent — left edge stripe ─────────────────────── */
+.pc-card::before {
+  content: '';
+  display: block;
+  width: 4px;
+  flex-shrink: 0;
+  background: var(--pc-accent);
+}
+
+.pc-pos-QB { --pc-accent: #5a9eff; --pc-badge-bg: #1a3a6e; --pc-badge-fg: #6bb2ff; }
+.pc-pos-RB { --pc-accent: #5acc5a; --pc-badge-bg: #1a3a1a; --pc-badge-fg: #6bcc6b; }
+.pc-pos-WR { --pc-accent: #e07850; --pc-badge-bg: #3a1a10; --pc-badge-fg: #e07850; }
+
+/* ── Photo panel ─────────────────────────────────────────────── */
+.pc-photo {
+  width: 280px;
+  min-height: 380px;
+  flex-shrink: 0;
+  position: relative;
+  background: #0b1530;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  min-height: 300px;
+}
+
+.pc-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.pc-photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.1);
+}
+
+.pc-silhouette {
+  width: 110px;
+  height: auto;
+}
+
+.pc-photo-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.2);
+}
+
+/* ghost rank number layered behind silhouette */
+.pc-rank-ghost {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 72px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.04);
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -2px;
+}
+
+/* ── Info panel ──────────────────────────────────────────────── */
+.pc-info {
+  flex: 1;
+  padding: 1.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+/* header */
+.pc-header {
+    
+}
+
+.pc-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 3px;
+  background: var(--pc-badge-bg);
+  color: var(--pc-badge-fg);
+  margin-bottom: 10px;
+}
+
+.pc-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 40px;
+  letter-spacing: 2px;
+  color: #ffffff;
+  line-height: 1;
+  margin: 0 0 4px;
+}
+
+.pc-college {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.3);
+  margin: 0;
+}
+
+/* stats row */
+.pc-stats {
+  display: flex;
+  gap: 24px;
+  padding: 1rem 0;
+  border-top: 0.5px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.08);
+}
+
+.pc-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pc-stat-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.pc-stat-value {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1;
+}
+
+.pc-stat-gold {
+  color: #f0c040;
+}
+
+/* footer */
+.pc-footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.pc-footer-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.25);
+  margin: 0 0 4px;
+}
+
+.pc-footer-team {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  letter-spacing: 1.5px;
+  color: #f0c040;
+  margin: 0;
+}
+
+.pc-pick-badge {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  color: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  padding: 5px 12px;
+}
