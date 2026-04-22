@@ -14,6 +14,7 @@
   border-radius: 12px;
   overflow: hidden;
   font-family: 'Barlow Condensed', sans-serif;
+  margin: 0px auto 20px;
 }
 
 /* ── Position accent — left edge stripe ─────────────────────── */
@@ -31,7 +32,7 @@
 
 /* ── Photo panel ─────────────────────────────────────────────── */
 .pc-photo {
-  width: 280px;
+  flex: 0 0 45%;
   min-height: 380px;
   flex-shrink: 0;
   position: relative;
@@ -77,7 +78,7 @@
   bottom: 10px;
   right: 10px;
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 72px;
+  font-size: 96px;
   line-height: 1;
   color: rgba(255, 255, 255, 0.04);
   pointer-events: none;
@@ -102,7 +103,7 @@
 
 .pc-badge {
   display: inline-block;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 2.5px;
   text-transform: uppercase;
@@ -115,7 +116,7 @@
 
 .pc-name {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 40px;
+  font-size: 50px;
   letter-spacing: 2px;
   color: #ffffff;
   line-height: 1;
@@ -123,7 +124,7 @@
 }
 
 .pc-college {
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.3);
@@ -137,6 +138,7 @@
   padding: 1rem 0;
   border-top: 0.5px solid rgba(255, 255, 255, 0.08);
   border-bottom: 0.5px solid rgba(255, 255, 255, 0.08);
+  justify-content: center;
 }
 
 .pc-stat {
@@ -146,7 +148,7 @@
 }
 
 .pc-stat-label {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.3);
@@ -154,7 +156,7 @@
 
 .pc-stat-value {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 28px;
+  font-size: 36px;
   letter-spacing: 1px;
   color: rgba(255, 255, 255, 0.85);
   line-height: 1;
@@ -181,7 +183,7 @@
 
 .pc-footer-team {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 22px;
+  font-size: 28px;
   letter-spacing: 1.5px;
   color: #f0c040;
   margin: 0;

@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600&display=swap');
+
+.header {
+    display: flex;
+    align-items: left;
+    margin-bottom: 1px;
+    
+    vertical-align: middle;
+    
+    border-radius: 4px;
+}
+
+h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 64px;
+    letter-spacing: 2px;
+    color: var(--text-h);
+    margin-left: 12px;
+    padding-top: 36px;
+    color: white;
+    border-bottom: 10px solid rgba(255, 255, 255, 0.452);
+}
+
+.logo-img {
+    width: 240px;
+    height: auto;
+}

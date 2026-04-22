@@ -50,6 +50,11 @@
   }
 }
 
+html {
+  background-color: #0a0f1e;
+  overscroll-behavior: none;
+}
+
 body {
   margin: 0;
 }

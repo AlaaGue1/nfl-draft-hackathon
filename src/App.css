@@ -1,5 +1,93 @@
 body {
-    background:
-        radial-gradient(ellipse at 30% 20%, rgba(246, 159, 21, 0.5) 0%, transparent 60%),
+    background-color: #0a0f1e;
+    background-image:
+        radial-gradient(ellipse at 30% 20%, rgba(164, 246, 21, 0.5) 0%, transparent 60%),
         linear-gradient(160deg, #0a0f1e, #0d1b3e); 
+    overscroll-behavior: contain;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.tab-bar {
+  display: flex;
+  gap: 8px;
+}
+
+.tab-btn {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  letter-spacing: 2px;
+  padding: 7px 26px;
+  background: transparent;
+  border: 1.5px solid rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.35);
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.15s;
+}
+
+.tab-btn:hover {
+  border-color: #f0c040;
+  color: #f0c040;
+}
+
+.tab-btn.active {
+  background: #f0c040;
+  border-color: #f0c040;
+  color: #0a0f1e;
+}
+
+.nav-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-btn {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 16px;
+  letter-spacing: 1.5px;
+  padding: 8px 22px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: rgba(255,255,255,0.4);
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.15s;
+}
+
+.nav-btn:hover:not(:disabled) {
+  border-color: rgba(255,255,255,0.4);
+  color: #fff;
+}
+
+.nav-btn:disabled {
+  opacity: 0.2;
+  cursor: default;
+}
+
+.nav-dots {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.dot.active {
+  background: #f0c040;
+  transform: scale(1.25);
 }
